@@ -8,7 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalyan-ram-kesagani)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![AI](https://img.shields.io/badge/AI%20%26%20Automation-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/kalyan-ram-kesagani)
+[![AI](https://img.shields.io/badge/AI%20%26%20Automation-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/kalyanram-k)
 
 </div>
 
@@ -75,13 +75,13 @@
 
 ### 🧩 My Problem-Solving Journey
 
-<a href="https://leetcode.com/u/k_kalyan_ram/">
+<a href="https://leetcode.com/u/kalyanram-k/">
   <img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
 </a>
 
 <br/><br/>
 
-<img src="https://leetcard.jacoblin.cool/k_kalyan_ram?theme=dark&font=Ubuntu&ext=heatmap" alt="LeetCode Statistics and Activity Heatmap"/>
+<img src="https://leetcard.jacoblin.cool/kalyanram-k?theme=dark&font=Ubuntu&ext=heatmap" alt="LeetCode Statistics and Activity Heatmap"/>
 
 </div>
 
@@ -89,9 +89,9 @@
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=kalyan-ram-kesagani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+<img src="https://github-stats-extended.vercel.app/api?username=kalyanram-k&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=kalyan-ram-kesagani&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=kalyanram-k&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 </div>
 
@@ -123,7 +123,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/kalyan-ram-kesagani)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/kalyanram-k)
 
 **BUILD · AUTOMATE · LEARN · IMPROVE**
 
