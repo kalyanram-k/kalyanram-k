@@ -99,7 +99,7 @@
 
 <div align="center">
 
-[![GitHub Contributions](https://img.shields.io/badge/View-GitHub%20Contributions-2ea44f?style=for-the-badge&logo=github)](https://github.com/kalyan-ram-kesagani?tab=overview)
+[![GitHub Contributions](https://img.shields.io/badge/View-GitHub%20Contributions-2ea44f?style=for-the-badge&logo=github)](https://github.com/kalyanram-k?tab=overview)
 
 *Consistently learning, building, and contributing.*
 
