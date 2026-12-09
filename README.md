@@ -6,7 +6,7 @@
 
 **Building Intelligent Applications · Automating Workflows · Exploring Cloud Technologies**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalyan-ram-kesagani)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalyanram-k)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![AI](https://img.shields.io/badge/AI%20%26%20Automation-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/kalyanram-k)
 
